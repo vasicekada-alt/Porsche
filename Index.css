@@ -1,0 +1,264 @@
+html {
+  scroll-padding-top: 150px;
+}
+header {
+    background-image: url(Obrazky/rallyhero.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    z-index: 1; 
+}
+
+.hero {
+    height: 100vh;
+    padding: 100px 0 50px;
+}
+
+
+.hero h1 {
+    font-size: 8vw;
+    font-weight: bold;
+    font-family: "Racing Sans One", serif;
+    color: rgb(39, 251, 107, 1);
+  
+}
+
+.hero p {
+    font-size:1.3em;
+    max-width: 500px;
+    
+}  
+
+
+
+.btn-custom {
+    
+    color: rgb(0, 0, 0) !important; 
+    background-color:  rgb(39, 251, 107) !important;
+    text-decoration: none !important;
+    
+    
+}
+
+.btn-custom:hover {
+    background-color: rgb(245, 245, 245) !important; 
+    color: rgb(0, 0, 0) !important; 
+    
+}
+
+
+.btn-custom a,
+.btn-custom2 a {
+    color: inherit; 
+    text-decoration: none; 
+}
+
+
+
+.btn-custom2 {
+background-color:rgb(10, 46, 54) !important;
+color:white !important;
+text-decoration: none !important;
+}
+
+.btn-custom2:hover {
+    background-color: rgb(245, 245, 245) !important; 
+    color: rgb(0, 0, 0) !important; 
+    
+}
+
+
+.racing-sans-one-regular {
+    font-family: "Racing Sans One", serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+  
+
+
+
+  
+
+
+.navbar {
+    background-color: rgba(0, 0, 0, 0.5) !important;
+    z-index: 2; 
+}
+
+.navbar .navbar-brand {
+    color: white;
+    font-family: "Racing Sans One", serif;
+    font-weight: bold;
+}
+
+.navbar .nav-link {
+    color: white ;
+    font-size: 1.1em;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-left: 15px;
+}
+
+.navbar .nav-link:hover {
+    color: rgb(39, 251, 107) ;
+}
+
+.custom-toggler {
+    background-color: #27fb6b !important;  
+  
+    width: 45px;  
+    height: 45px;  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+
+.navbar-brand:hover {
+    color: #27fb6b !important;  
+}
+body {
+    background: linear-gradient(113deg, rgba(148,125,101,1) 59%, rgba(159,147,41,1) 76%);
+    
+}
+
+.card {
+    border: none;
+    box-shadow: 0 10px 5px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease-in-out;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    border-radius: 10px ;
+    height: 300px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 20px;
+    font-family: "Racing Sans One", serif; 
+   
+}
+
+.btn-danger {
+    background-color: red;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: background 0.3s ease-in-out;
+}
+
+.btn-danger:hover {
+    background-color: darkred;
+}
+
+.card-text
+ {
+    color: white;
+}
+
+.navbar-brand:focus, 
+.navbar-brand:active {
+    color: #fff !important; 
+   
+}
+
+
+
+.bub i:hover {
+    color: rgb(180, 37, 37);
+    transition-duration: 0.5s;
+}
+
+.rating {
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 0.3rem;
+    --stroke: #666;
+    --fill: #ffc73a;
+    justify-content: center;
+  }
+  
+  .rating input {
+    appearance: unset;
+  }
+  
+  .rating label {
+    cursor: pointer;
+  }
+  
+  .rating svg {
+    width: 2rem;
+    height: 2rem;
+    overflow: visible;
+    fill: transparent;
+    stroke: var(--stroke);
+    stroke-linejoin: bevel;
+    stroke-dasharray: 12;
+    animation: idle 4s linear infinite;
+    transition: stroke 0.2s, fill 0.5s;
+  }
+  
+  @keyframes idle {
+    from {
+      stroke-dashoffset: 24;
+    }
+  }
+  
+  .rating label:hover svg {
+    stroke: var(--fill);
+  }
+  
+  .rating input:checked ~ label svg {
+    transition: 0s;
+    animation: idle 4s linear infinite, yippee 0.75s backwards;
+    fill: var(--fill);
+    stroke: var(--fill);
+    stroke-opacity: 0;
+    stroke-dasharray: 0;
+    stroke-linejoin: miter;
+    stroke-width: 8px;
+  }
+  
+  @keyframes yippee {
+    0% {
+      transform: scale(1);
+      fill: var(--fill);
+      fill-opacity: 0;
+      stroke-opacity: 1;
+      stroke: var(--stroke);
+      stroke-dasharray: 10;
+      stroke-width: 1px;
+      stroke-linejoin: bevel;
+    }
+  
+    30% {
+      transform: scale(0);
+      fill: var(--fill);
+      fill-opacity: 0;
+      stroke-opacity: 1;
+      stroke: var(--stroke);
+      stroke-dasharray: 10;
+      stroke-width: 1px;
+      stroke-linejoin: bevel;
+    }
+  
+    30.1% {
+      stroke: var(--fill);
+      stroke-dasharray: 0;
+      stroke-linejoin: miter;
+      stroke-width: 8px;
+    }
+  
+    60% {
+      transform: scale(1.2);
+      fill: var(--fill);
+    }
+  }
+  
